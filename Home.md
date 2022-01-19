@@ -9,6 +9,7 @@ Useful tips for Git:
 - Meld: Great tool for viewing differences between files. Can be linked to ``git difftool``
   - http://meldmerge.org/
 
+# compatibility status
 
 Track the compatibility of the different models with different versions of OpenModelica and Dymola.
 
