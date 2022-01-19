@@ -8,3 +8,23 @@ Useful tips for Git:
   - ``hist = log --graph --decorate --oneline --all``
 - Meld: Great tool for viewing differences between files. Can be linked to ``git difftool``
   - http://meldmerge.org/
+
+
+Track the compatibility of the different models with different versions of OpenModelica and Dymola.
+
+"FMU" means: The functional mockup unit can be created by that program version and works with pyfmi
+
+Reflects status at b01a639
+
+| Model                        | OpenModelica 1.16.2 | OpenModelica 1.18.0 | Dymola 2021 |
+|------------------------------|---------------------|---------------------|-------------|
+| Gesamt_Sim_noLP              | ☑                   | ☑                   | ☑           |
+| Gesamt_Sim_noLP (FMU)        | not tested                   | not tested                   | not tested           |
+| Gesamt_Sim_ExcelReadIn       | ☐                   | ☐                   | ☐ (crashes at 5.7s)          |
+| Gesamt_Sim_ExcelReadIn (FMU) | not tested                   | not tested                  | not tested           |
+| FMU_PhyModel                 | ☑                   | ☑                   | ☑           |
+| FMU_PhyModel (FMU)           | ☐                   | ☐                   | not tested           |
+| FMU_PhyModel_sorted          | ☑                   | ☑                   | ☑           |
+| FMU_PhyModel_sorted (FMU)    | ☐                   | ☐                   | not tested           |
+| ElectrolysisSystem           | ☑                   | ☐                   | ☑           |
+| ElectrolysisSystem (FMU)     | ☑                   | ☐                   | not tested           |
