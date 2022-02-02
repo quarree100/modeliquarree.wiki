@@ -15,7 +15,7 @@ Track the compatibility of the different models with different versions of OpenM
 
 "FMU" means: The functional mockup unit can be created by that program version and works with pyfmi
 
-Reflects status at [b01a639](https://github.com/quarree100/modeliquarree/commit/b01a6396d2bbe5853712c5a5fb77e62bf35fd0a5)
+## Status at [b01a639](https://github.com/quarree100/modeliquarree/commit/b01a6396d2bbe5853712c5a5fb77e62bf35fd0a5) (15 Dec 2021)
 
 | Model                        | OpenModelica 1.16.2 | OpenModelica 1.18.0 | Dymola 2021 |
 |------------------------------|---------------------|---------------------|-------------|
