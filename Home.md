@@ -34,7 +34,7 @@ Track the compatibility of the different models with different versions of OpenM
 
 | Model                        | OpenModelica 1.16.2 | OpenModelica 1.18.0 | Dymola 2021 | Simulink   |
 |------------------------------|---------------------|---------------------|-------------|------------|
-| Gesamt_Sim_noLP              | not tested          | not tested          | not tested  | not tested |
+| Gesamt_Sim_noLP              | ☑                   | ☑                  | not tested  | not tested |
 | Gesamt_Sim_noLP (FMU)        | not tested          | not tested          | not tested  | not tested |
 | FMU_PhyModel                 | ☑                   | ☑                  | not tested  | not tested |
 | FMU_PhyModel (FMU)           | ☑                   | ☑                  | not tested  | ☑         |
