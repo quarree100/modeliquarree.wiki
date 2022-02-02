@@ -30,6 +30,19 @@ Track the compatibility of the different models with different versions of OpenM
 | ElectrolysisSystem           | ☑                   | ☐                   | ☑           |
 | ElectrolysisSystem (FMU)     | ☑                   | ☐                   | not tested           |
 
+## Status at [2fc9776](https://github.com/quarree100/modeliquarree/commit/2fc9776) (16 Nov 2021)
+
+| Model                        | OpenModelica 1.16.2 | OpenModelica 1.18.0 | Dymola 2021 |
+|------------------------------|---------------------|---------------------|-------------|
+| Gesamt_Sim_noLP              | ☑                   | ☑                  | not tested  |
+| Gesamt_Sim_noLP (FMU)        | not tested          | not tested          | not tested  |
+| FMU_PhyModel                 | ☑                   | ☑                  | not tested  |
+| FMU_PhyModel (FMU)           | ☐ "Exit Initialize returned with an error"| ☐ "Exit Initialize returned with an error"| not tested  |
+| FMU_PhyModel_sorted          | ☑                   | ☑                  | not tested  |
+| FMU_PhyModel_sorted (FMU)    | ☐ "Exit Initialize returned with an error"| ☐ "Exit Initialize returned with an error"| not tested  |
+| ElectrolysisSystem           | not tested           | not tested          | not tested  |
+| ElectrolysisSystem (FMU)     | ☑                   | ☐ no .fmu created  | not tested  |
+
 ## Status at [1bb0cea](https://github.com/quarree100/modeliquarree/commit/1bb0cea) (4 Aug 2021)
 
 | Model                        | OpenModelica 1.16.2 | OpenModelica 1.18.0 | Dymola 2021 | Simulink   |
