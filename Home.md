@@ -53,3 +53,14 @@ Model without detailed electrolyser.
 | Gesamt_Sim_noLP (FMU)        | not tested          | not tested          | not tested  | not tested |
 | FMU_PhyModel                 | ☑                   | ☑                  | not tested  | not tested |
 | FMU_PhyModel (FMU)           | ☑                   | ☑                  | not tested  | ☑         |
+
+
+# Versions
+Drafts for defining some versions
+
+- 0.1.0 [33bf438](https://github.com/quarree100/modeliquarree/commit/33bf438) Provide BouncingBall example
+- 0.2.0 [957ff9b](https://github.com/quarree100/modeliquarree/commit/957ff9b) Include hptestbench (OpenModelica Heatpump Testbench in Python)
+- 0.3.0 [1bb0cea](https://github.com/quarree100/modeliquarree/commit/1bb0cea) District model with simplified electrolyser
+- 0.4.0 [47a8669](https://github.com/quarree100/modeliquarree/commit/47a8669) District model with detailed electrolyser
+- 0.5.0 [2fc9776](https://github.com/quarree100/modeliquarree/commit/2fc9776) Inclusion of ExcelReader
+- 0.6.0 [7974715](https://github.com/quarree100/modeliquarree/commit/7974715) Removal of detailed electrolyser from district model
